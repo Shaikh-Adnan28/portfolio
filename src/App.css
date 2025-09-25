@@ -1,0 +1,11 @@
+.main-right{
+    border-radius: 0;
+}
+
+@media (max-width: 769px) {
+    .main-right{
+        border-radius: 50%;
+        border-color: #8245ec;
+        box-shadow: 0 0 20px #8245ec8f;
+    }
+}
