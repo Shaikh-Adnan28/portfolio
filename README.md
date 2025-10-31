@@ -1,12 +1,32 @@
-# React + Vite
+Url = https://portfolio-of-adnanshaikh.netlify.app/
+Project Title
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio of Adnan Shaikh
 
-Currently, two official plugins are available:
+Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This is the personal portfolio website of Adnan Shaikh, showcasing his skills, projects, and professional profile as a front-end developer and React.js specialist. The site presents a clean, modern design and serves as a professional digital presence to highlight his work, experience, and capabilities.
 
-## Expanding the ESLint configuration
+Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A comprehensive About / Bio section introducing Adnan, his background and key professional attributes.
+
+A Skills section outlining proficiency in front-end technologies (e.g., React.js, JavaScript, HTML/CSS) and other relevant tools or libraries.
+
+A Projects section featuring live examples or links (possibly with visuals or case-studies) of his work to demonstrate practical experience.
+
+A Contact section for reaching out, including links to LinkedIn, GitHub or email.
+
+Responsive design: Optimised for desktop and mobile to ensure accessibility across devices.
+
+Professional styling, typography and layout to create a polished portfolio that matches industry standards.
+
+Technical Stack
+
+Frontend: React.js (or similar JS framework) with functional components and hooks.
+
+Styling: CSS3 (possibly using frameworks or custom styles) for a clean, modern look.
+
+Deployment & Hosting: Hosted on Netlify, offering continuous deployment from the source repository.
+
+Version Control & Documentation: Ideally integrated with a GitHub or GitLab repo (for source code, version tracking, future contributions).
